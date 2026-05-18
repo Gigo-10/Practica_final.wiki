@@ -170,8 +170,8 @@ Cálculo del promedio general.
 <h2 data-start="9044" data-end="9076" data-section-id="jzit3i">Promedio de notas por materia</h2>
 <p data-start="9078" data-end="9178">Mediante un gráfico de barras se analizaron las materias con mayores y menores promedios académicos.</p>
 <hr data-start="9180" data-end="9183">
-<h2 data-start="9185" data-end="9220" data-section-id="dipksx">Relación entre asistencia y nota</h2>
-<p data-start="9222" data-end="9468">Se utilizó un gráfico de dispersión para analizar la posible relación entre el porcentaje de asistencia y las calificaciones obtenidas por los estudiantes. Esta visualización permitió observar tendencias relacionadas con el rendimiento académico.</p>
+<h2 data-start="9185" data-end="9220" data-section-id="dipksx">Distribución de notas por cantidad de estudiantes</h2>
+<p data-start="9222" data-end="9468">La visualización corresponde a un histograma de distribución de notas de los estudiantes. El gráfico permite observar cómo se distribuyen las calificaciones dentro del dataset analizado. Se evidencia que las notas se encuentran comprendidas principalmente entre 5 y 10 puntos, presentando una distribución relativamente uniforme entre los diferentes intervalos. Además, se observa que existe una mayor concentración de estudiantes en rangos cercanos a las notas medias y altas, lo cual indica un comportamiento académico estable dentro de la población analizada.</p>
 <hr data-start="9470" data-end="9473">
 <h1 data-start="9475" data-end="9492" data-section-id="asjgq0">5. Conclusiones</h1>
 <p data-start="9494" data-end="9655">El desarrollo del proyecto permitió aplicar un flujo completo de análisis de datos utilizando herramientas ampliamente empleadas en ciencia de datos y analítica.</p>
@@ -200,4 +200,4 @@ https://docs.python.org/3/library/sqlite3.html
 <li data-start="10847" data-end="10943" data-section-id="12vusgu">
 <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">SQLite</span></span>. (2025). <em data-start="10896" data-end="10918">SQLite Documentation</em>. <a data-start="10920" data-end="10943" rel="noopener" target="_new" class="decorated-link" href="https://www.sqlite.org/">https://www.sqlite.org/</a></li></ul><!--EndFragment-->
 </body>
-</html>1. 
+</html> 

@@ -62,9 +62,38 @@ Filtrar estudiantes según su rendimiento.
 <p data-start="4163" data-end="4387"><span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">JupyterLab</span></span> es un entorno interactivo utilizado ampliamente en proyectos de ciencia de datos. Permite combinar código, texto, resultados y visualizaciones dentro de un mismo documento tipo notebook.</p>
 <p data-start="4389" data-end="4487">El notebook desarrollado permitió documentar paso a paso el flujo completo del análisis realizado.</p>
 <hr data-start="4489" data-end="4492">
-<h2 data-start="4494" data-end="4503" data-section-id="wcxajk">GitHub</h2>
-<p data-start="4505" data-end="4744"><span class="" data-state="closed"><a target="_blank" class="decorated-link" rel="noopener" href="https://github.com?utm_source=chatgpt.com">GitHub</a></span> es una plataforma de control de versiones y almacenamiento de proyectos de software. Su uso permite organizar archivos, compartir proyectos y documentar procesos técnicos mediante repositorios y Wikis.</p>
-<p data-start="4746" data-end="4870">En este proyecto GitHub fue utilizado para almacenar el código fuente, datasets, consultas SQL y documentación del proyecto.</p>
+<h2 data-start="4494" data-end="4503" data-section-id="wcxajk">sqlite3</h2>
+
+<p data-start="4505" data-end="4860">
+sqlite3 es un módulo incorporado en Python que permite conectarse y trabajar con bases de datos SQLite de manera sencilla. Este módulo facilita la creación de conexiones hacia archivos .db, así como la ejecución de consultas SQL directamente desde Python.
+</p>
+
+<p data-start="4862" data-end="4920">
+Mediante sqlite3 es posible:
+</p>
+
+<ul data-start="4922" data-end="5150">
+<li data-start="4922" data-end="4965">Crear bases de datos SQLite.</li>
+<li data-start="4966" data-end="5015">Crear tablas y almacenar registros.</li>
+<li data-start="5016" data-end="5055">Ejecutar consultas SQL.</li>
+<li data-start="5056" data-end="5115">Conectar bases de datos con Pandas.</li>
+<li data-start="5116" data-end="5150">Obtener información para análisis y visualización.</li>
+</ul>
+
+<p data-start="5152" data-end="5220">
+En el presente proyecto, sqlite3 fue utilizado para:
+</p>
+
+<ul data-start="5222" data-end="5520">
+<li data-start="5222" data-end="5285">Crear la base de datos universidad.db.</li>
+<li data-start="5286" data-end="5358">Establecer la conexión entre Python y SQLite.</li>
+<li data-start="5359" data-end="5438">Ejecutar consultas SQL desde JupyterLab.</li>
+<li data-start="5439" data-end="5520">Consumir información académica almacenada en la tabla notas.</li>
+</ul>
+
+<p data-start="5522" data-end="5755">
+La integración entre sqlite3 y Pandas permitió trabajar los datos de la base de datos como DataFrames, facilitando posteriormente el análisis estadístico y las visualizaciones.
+</p>
 <hr data-start="4872" data-end="4875">
 <h1 data-start="4877" data-end="4911" data-section-id="10ocwmd">3. Descripción del dataset usado</h1>
 <p data-start="4913" data-end="5114">Para el desarrollo del proyecto se utilizaron dos datasets provenientes de diferentes fuentes de información, con el objetivo de integrar datos estructurados mediante herramientas de análisis de datos.</p>
@@ -162,193 +191,13 @@ Cálculo del promedio general.
 <li data-start="10749" data-end="10845" data-section-id="1sc4xha">
 <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">Python</span></span>. (2025). <em data-start="10798" data-end="10820">Python Documentation</em>. <a data-start="10822" data-end="10845" rel="noopener" target="_new" class="decorated-link" href="https://www.python.org/">https://www.python.org/</a>
 </li>
+<li data-start="5756" data-end="5900">
+sqlite3. (2025). <i>sqlite3 — DB-API 2.0 interface for SQLite databases</i>. 
+<a target="_blank" rel="noopener" href="https://docs.python.org/3/library/sqlite3.html">
+https://docs.python.org/3/library/sqlite3.html
+</a>
+</li>
 <li data-start="10847" data-end="10943" data-section-id="12vusgu">
 <span class="hover:entity-accent entity-underline inline cursor-pointer align-baseline"><span class="whitespace-normal">SQLite</span></span>. (2025). <em data-start="10896" data-end="10918">SQLite Documentation</em>. <a data-start="10920" data-end="10943" rel="noopener" target="_new" class="decorated-link" href="https://www.sqlite.org/">https://www.sqlite.org/</a></li></ul><!--EndFragment-->
 </body>
-</html>1. Introducción
-
-En la actualidad, el análisis de datos se ha convertido en una herramienta fundamental para la toma de decisiones en diferentes áreas, especialmente en el ámbito educativo. Las instituciones académicas generan grandes volúmenes de información relacionados con estudiantes, calificaciones, asistencia y rendimiento académico, los cuales pueden ser aprovechados mediante técnicas de análisis de datos para identificar patrones, tendencias y oportunidades de mejora.
-
-El presente proyecto tiene como finalidad desarrollar un análisis académico de estudiantes universitarios utilizando herramientas de ciencia de datos y análisis estadístico en Python. Para ello, se emplearon dos fuentes de datos diferentes: un archivo CSV que contiene información general de estudiantes y una base de datos SQLite con registros académicos relacionados con materias, notas y asistencia.
-
-El proyecto busca demostrar la integración de múltiples fuentes de información mediante el uso de la librería Pandas, así como la aplicación de consultas SQL y visualizaciones gráficas para interpretar los datos obtenidos. Además, se pretende evidenciar cómo las herramientas tecnológicas actuales permiten automatizar procesos de análisis y generar información útil para la comprensión del rendimiento estudiantil.
-
-A través de este trabajo se desarrolló un flujo completo de análisis de datos que incluye generación de datasets, carga de información, integración de datos, consultas SQL, análisis exploratorio y visualización de resultados utilizando JupyterLab como entorno de desarrollo.
-
-2. Marco teórico
-Python
-
-Python es uno de los lenguajes de programación más utilizados en el área de ciencia de datos, análisis estadístico e inteligencia artificial debido a su facilidad de uso, versatilidad y gran cantidad de librerías especializadas. Su sintaxis sencilla permite desarrollar proyectos de análisis de información de forma eficiente y escalable.
-
-En este proyecto, Python fue utilizado como lenguaje principal para la generación de datos, conexión a bases de datos, procesamiento de información y creación de visualizaciones.
-
-Pandas
-
-pandas es una librería especializada en manipulación y análisis de datos estructurados. Permite trabajar con estructuras tipo DataFrame, facilitando operaciones como limpieza, transformación, agrupamiento, unión y análisis estadístico de datasets provenientes de diferentes fuentes.
-
-Dentro del proyecto, Pandas fue utilizado para:
-
-Cargar archivos CSV.
-Consumir información desde SQLite.
-Integrar datasets mediante relaciones entre tablas.
-Realizar análisis estadísticos.
-Exportar datasets finales.
-SQLite
-
-SQLite es un sistema de gestión de bases de datos relacional ligero y de código abierto. A diferencia de otros motores de bases de datos, SQLite funciona mediante un único archivo local, lo que facilita su implementación en proyectos académicos y de análisis de datos.
-
-SQLite permite ejecutar consultas SQL reales para filtrar, agrupar y analizar información almacenada estructuradamente. En este proyecto se utilizó para almacenar registros académicos relacionados con materias, notas y asistencia.
-
-SQL
-
-SQL (Structured Query Language) es un lenguaje estándar utilizado para gestionar y consultar bases de datos relacionales. Mediante SQL es posible realizar consultas, agrupamientos, filtros y cálculos estadísticos sobre grandes volúmenes de información.
-
-En este proyecto se emplearon consultas SQL para:
-
-Consultar registros completos.
-Calcular promedios por materia.
-Obtener estadísticas académicas.
-Filtrar estudiantes según su rendimiento.
-Matplotlib
-
-Matplotlib es una librería gráfica utilizada para la creación de visualizaciones en Python. Permite generar gráficos estadísticos como barras, líneas, histogramas y diagramas de dispersión.
-
-Las visualizaciones generadas en este proyecto permitieron interpretar de forma visual los resultados académicos y comprender mejor el comportamiento de los datos.
-
-JupyterLab
-
-JupyterLab es un entorno interactivo utilizado ampliamente en proyectos de ciencia de datos. Permite combinar código, texto, resultados y visualizaciones dentro de un mismo documento tipo notebook.
-
-El notebook desarrollado permitió documentar paso a paso el flujo completo del análisis realizado.
-
-sqlite3
-
-sqlite3 es un módulo incorporado en Python que permite conectarse y trabajar con bases de datos SQLite de manera sencilla. Este módulo facilita la creación de conexiones hacia archivos .db, así como la ejecución de consultas SQL directamente desde Python.
-
-Mediante sqlite3 es posible:
-
-Crear bases de datos SQLite.
-Crear tablas y almacenar registros.
-Ejecutar consultas SQL.
-Conectar bases de datos con Pandas.
-Obtener información para análisis y visualización.
-
-En el presente proyecto, sqlite3 fue utilizado para:
-
-Crear la base de datos universidad.db.
-Establecer la conexión entre Python y SQLite.
-Ejecutar consultas SQL desde JupyterLab.
-Consumir información académica almacenada en la tabla notas.
-
-La integración entre sqlite3 y Pandas permitió trabajar los datos de la base de datos como DataFrames, facilitando posteriormente el análisis estadístico y las visualizaciones.
-
-3. Descripción del dataset usado
-
-Para el desarrollo del proyecto se utilizaron dos datasets provenientes de diferentes fuentes de información, con el objetivo de integrar datos estructurados mediante herramientas de análisis de datos.
-
-Dataset CSV
-
-El primer dataset corresponde a un archivo CSV denominado estudiantes.csv, el cual contiene información general de estudiantes universitarios. Este dataset fue generado artificialmente mediante Python y contiene un total de 5000 registros.
-
-Las columnas utilizadas fueron:
-
-Campo	Descripción
-id_estudiante	Identificador único del estudiante
-nombre	Nombre completo del estudiante
-carrera	Carrera universitaria
-edad	Edad del estudiante
-genero	Género del estudiante
-semestre	Semestre académico actual
-
-La información contenida en este dataset permite realizar segmentaciones y análisis demográficos relacionados con la población estudiantil.
-
-Dataset SQL
-
-El segundo dataset fue almacenado en una base de datos SQLite llamada universidad.db, específicamente en una tabla denominada notas. Este dataset contiene información académica relacionada con materias, notas y asistencia.
-
-La tabla cuenta con 5000 registros y las siguientes columnas:
-
-Campo	Descripción
-id_nota	Identificador único del registro
-id_estudiante	Identificador del estudiante
-materia	Nombre de la materia
-nota	Calificación obtenida
-asistencia	Porcentaje de asistencia
-
-Este dataset permitió realizar análisis académicos y establecer relaciones entre el rendimiento estudiantil y variables como asistencia y carrera.
-
-4. Descripción de los pasos realizados en el proyecto
-
-El desarrollo del proyecto se realizó siguiendo una metodología estructurada de análisis de datos.
-
-Generación del dataset CSV
-
-Inicialmente se desarrolló un script en Python para generar un archivo CSV con 5000 registros de estudiantes. Para ello se utilizaron estructuras de datos y funciones aleatorias que permitieron construir información académica simulada.
-
-Creación de la base de datos SQLite
-
-Posteriormente, se creó una base de datos SQLite denominada universidad.db. Mediante Python y Pandas se generaron 5000 registros académicos correspondientes a notas, materias y asistencia, los cuales fueron almacenados en la tabla notas.
-
-Carga de datos mediante Pandas
-
-Los dos datasets fueron cargados en JupyterLab utilizando la librería Pandas:
-
-pd.read_csv() para consumir el archivo CSV.
-pd.read_sql() para consultar información desde SQLite.
-
-Esto permitió trabajar ambos datasets como estructuras DataFrame.
-
-Ejecución de consultas SQL
-
-Se desarrollaron consultas SQL para realizar análisis estadísticos sobre la base de datos. Entre las consultas realizadas se incluyen:
-
-Consulta completa de registros.
-Promedio de notas por materia.
-Cantidad de registros por materia.
-Filtrado de estudiantes con alto rendimiento académico.
-Cálculo del promedio general.
-Integración de datasets
-
-Una vez cargados ambos datasets, se realizó una unión mediante el campo id_estudiante usando la función merge() de Pandas. Esto permitió combinar información demográfica y académica en un único dataset consolidado.
-
-Generación del dataset final
-
-Después de integrar la información, se exportó un nuevo archivo denominado dataset_final.csv, el cual contiene la información consolidada utilizada para las visualizaciones y análisis finales.
-
-4.1 Descripción de las visualizaciones generadas
-
-Con el objetivo de interpretar visualmente los datos obtenidos, se desarrollaron varias visualizaciones utilizando Matplotlib.
-
-Promedio de notas por carrera
-
-Se generó un gráfico de barras para representar el promedio académico de cada carrera universitaria. Esta visualización permitió identificar diferencias en el rendimiento promedio entre carreras.
-
-Cantidad de estudiantes por carrera
-
-Se desarrolló un gráfico de barras para mostrar la distribución de estudiantes según la carrera universitaria. Esto permitió observar qué carreras presentan mayor número de registros.
-
-Promedio de notas por materia
-
-Mediante un gráfico de barras se analizaron las materias con mayores y menores promedios académicos.
-
-Relación entre asistencia y nota
-
-Se utilizó un gráfico de dispersión para analizar la posible relación entre el porcentaje de asistencia y las calificaciones obtenidas por los estudiantes. Esta visualización permitió observar tendencias relacionadas con el rendimiento académico.
-
-5. Conclusiones
-
-El desarrollo del proyecto permitió aplicar un flujo completo de análisis de datos utilizando herramientas ampliamente empleadas en ciencia de datos y analítica.
-
-Se logró integrar información proveniente de diferentes fuentes de datos, específicamente un archivo CSV y una base de datos SQLite, demostrando la capacidad de Pandas para consumir y unificar información estructurada.
-
-Asimismo, el uso de SQL permitió realizar consultas y cálculos estadísticos directamente sobre la base de datos, facilitando el análisis académico de los estudiantes.
-
-Las visualizaciones generadas mediante Matplotlib permitieron interpretar los resultados de forma clara y comprensible, evidenciando patrones relacionados con el rendimiento académico, la asistencia y la distribución estudiantil.
-
-Finalmente, el proyecto permitió fortalecer conocimientos relacionados con Python, análisis de datos, consultas SQL, integración de datasets y visualización de información, consolidando competencias fundamentales en el área de ciencia de datos.
-
-6. Bibliografía
-pandas. (2025). Pandas Documentation. https://pandas.pydata.org/
-Matplotlib. (2025). Matplotlib Documentation. https://matplotlib.org/
-Python. (2025). Python Documentation. https://www.python.org/
-SQLite. (2025). SQLite Documentation. https://www.sqlite.org/
+</html>1. 

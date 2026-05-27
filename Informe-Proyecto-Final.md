@@ -159,21 +159,87 @@ Cálculo del promedio general.
 <h2 data-start="8164" data-end="8195" data-section-id="yjzmkb">Generación del dataset final</h2>
 <p data-start="8197" data-end="8391">Después de integrar la información, se exportó un nuevo archivo denominado <code data-start="8272" data-end="8291">dataset_final.csv</code>, el cual contiene la información consolidada utilizada para las visualizaciones y análisis finales.</p>
 <hr data-start="8393" data-end="8396">
-<h1 data-start="8398" data-end="8448" data-section-id="1vmbh48">4.1 Descripción de las visualizaciones generadas</h1>
-<p data-start="8450" data-end="8576">Con el objetivo de interpretar visualmente los datos obtenidos, se desarrollaron varias visualizaciones utilizando Matplotlib.</p>
-<h2 data-start="8578" data-end="8610" data-section-id="hwzfq5">Promedio de notas por carrera</h2>
-<p data-start="8612" data-end="8807">Se generó un gráfico de barras para representar el promedio académico de cada carrera universitaria. Esta visualización permitió identificar diferencias en el rendimiento promedio entre carreras.</p>
+<h1 data-start="8398" data-end="8448" data-section-id="1vmbh48">
+4.1 Descripción de las visualizaciones generadas
+</h1>
+
+<p data-start="8450" data-end="8576">
+Con el objetivo de interpretar visualmente los datos obtenidos, se desarrollaron varias visualizaciones utilizando Matplotlib.
+</p>
+
+<h2 data-start="8578" data-end="8610" data-section-id="hwzfq5">
+Promedio de notas por carrera
+</h2>
+
+<p data-start="8612" data-end="8807">
+Se generó un gráfico de barras para representar el promedio académico de cada carrera universitaria. Esta visualización permitió identificar diferencias en el rendimiento promedio entre carreras.
+</p>
+
+<p align="center">
+  <img src="../imagenes PF/promedio_carrera.png" width="700">
+</p>
+
 <hr data-start="8809" data-end="8812">
-<h2 data-start="8814" data-end="8852" data-section-id="1jfq0u2">Cantidad de estudiantes por carrera</h2>
-<p data-start="8854" data-end="9037">Se desarrolló un gráfico de barras para mostrar la distribución de estudiantes según la carrera universitaria. Esto permitió observar qué carreras presentan mayor número de registros.</p>
+
+<h2 data-start="8814" data-end="8852" data-section-id="1jfq0u2">
+Cantidad de estudiantes por carrera
+</h2>
+
+<p data-start="8854" data-end="9037">
+Se desarrolló un gráfico de barras para mostrar la distribución de estudiantes según la carrera universitaria. Esto permitió observar qué carreras presentan mayor número de registros.
+</p>
+
+<p align="center">
+  <img src="../imagenes PF/cantidad_estudiantes.png" width="700">
+</p>
+
 <hr data-start="9039" data-end="9042">
-<h2 data-start="9044" data-end="9076" data-section-id="jzit3i">Promedio de notas por materia</h2>
-<p data-start="9078" data-end="9178">Mediante un gráfico de barras se analizaron las materias con mayores y menores promedios académicos.</p>
+
+<h2 data-start="9044" data-end="9076" data-section-id="jzit3i">
+Promedio de notas por materia
+</h2>
+
+<p data-start="9078" data-end="9178">
+Mediante un gráfico de barras se analizaron las materias con mayores y menores promedios académicos.
+</p>
+
+<p align="center">
+  <img src="../imagenes PF/promedio_materia.png" width="700">
+</p>
+
 <hr data-start="9180" data-end="9183">
-<h2 data-start="9185" data-end="9220" data-section-id="dipksx">Distribución de notas por cantidad de estudiantes</h2>
-<p data-start="9222" data-end="9468">La visualización corresponde a un histograma de distribución de notas de los estudiantes. El gráfico permite observar cómo se distribuyen las calificaciones dentro del dataset analizado. Se evidencia que las notas se encuentran comprendidas principalmente entre 5 y 10 puntos, presentando una distribución relativamente uniforme entre los diferentes intervalos. Además, se observa que existe una mayor concentración de estudiantes en rangos cercanos a las notas medias y altas, lo cual indica un comportamiento académico estable dentro de la población analizada.</p>
+
+<h2 data-start="9185" data-end="9220" data-section-id="dipksx">
+Distribución de notas por cantidad de estudiantes
+</h2>
+
+<p data-start="9222" data-end="9468">
+La visualización corresponde a un histograma de distribución de notas de los estudiantes. El gráfico permite observar cómo se distribuyen las calificaciones dentro del dataset analizado. Se evidencia que las notas se encuentran comprendidas principalmente entre 5 y 10 puntos, presentando una distribución relativamente uniforme entre los diferentes intervalos. Además, se observa que existe una mayor concentración de estudiantes en rangos cercanos a las notas medias y altas, lo cual indica un comportamiento académico estable dentro de la población analizada.
+</p>
+
+<p align="center">
+  <img src="../imagenes PF/distribucion_notas.png" width="700">
+</p>
+
 <hr data-start="9470" data-end="9473">
-<h1 data-start="9475" data-end="9492" data-section-id="asjgq0">5. Conclusiones</h1>
+
+<h2>
+Relación entre asistencia y nota
+</h2>
+
+<p>
+Se desarrolló un gráfico de dispersión para analizar la relación entre el porcentaje de asistencia y las calificaciones obtenidas por los estudiantes. La visualización permitió identificar tendencias entre la asistencia académica y el rendimiento estudiantil.
+</p>
+
+<p align="center">
+  <img src="../imagenes PF/asistencia_vs_nota.png" width="700">
+</p>
+
+<hr data-start="9470" data-end="9473">
+
+<h1 data-start="9475" data-end="9492" data-section-id="asjgq0">
+5. Conclusiones
+</h1>
 <p data-start="9494" data-end="9655">El desarrollo del proyecto permitió aplicar un flujo completo de análisis de datos utilizando herramientas ampliamente empleadas en ciencia de datos y analítica.</p>
 <p data-start="9657" data-end="9875">Se logró integrar información proveniente de diferentes fuentes de datos, específicamente un archivo CSV y una base de datos SQLite, demostrando la capacidad de Pandas para consumir y unificar información estructurada.</p>
 <p data-start="9877" data-end="10043">Asimismo, el uso de SQL permitió realizar consultas y cálculos estadísticos directamente sobre la base de datos, facilitando el análisis académico de los estudiantes.</p>

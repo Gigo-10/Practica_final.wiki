@@ -176,7 +176,7 @@ Se generó un gráfico de barras para representar el promedio académico de cada
 </p>
 
 <p align="center">
-  <img src="../imagenes_PF/promedio_carreras.png" width="700">
+   <img src="https://raw.githubusercontent.com/Gigo-10/Practica_final/main/imagenes_PF/distribucion_notas.png" width="700">
 </p>
 
 <hr data-start="8809" data-end="8812">

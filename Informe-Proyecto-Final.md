@@ -176,7 +176,7 @@ Se generó un gráfico de barras para representar el promedio académico de cada
 </p>
 
 <p align="center">
-  <img src="../imagenes PF/promedio_carreras.png" width="700">
+  <img src="../imagenes_PF/promedio_carreras.png" width="700">
 </p>
 
 <hr data-start="8809" data-end="8812">
@@ -190,7 +190,7 @@ Se desarrolló un gráfico de barras para mostrar la distribución de estudiante
 </p>
 
 <p align="center">
-  <img src="../imagenes PF/cantindad_estudiantes.png" width="700">
+  <img src="../imagenes_PF/cantindad_estudiantes.png" width="700">
 </p>
 
 <hr data-start="9039" data-end="9042">
@@ -204,7 +204,7 @@ Mediante un gráfico de barras se analizaron las materias con mayores y menores 
 </p>
 
 <p align="center">
-  <img src="../imagenes PF/promedio_materia.png" width="700">
+  <img src="../imagenes_PF/promedio_materia.png" width="700">
 </p>
 
 <hr data-start="9180" data-end="9183">
@@ -218,7 +218,7 @@ La visualización corresponde a un histograma de distribución de notas de los e
 </p>
 
 <p align="center">
-  <img src="../imagenes PF/distribucion_notas.png" width="700">
+  <img src="../imagenes_PF/distribucion_notas.png" width="700">
 </p>
 
 

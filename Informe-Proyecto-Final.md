@@ -225,6 +225,15 @@ La visualización corresponde a un histograma de distribución de notas de los e
 <hr data-start="9470" data-end="9473">
 
 <h1 data-start="9475" data-end="9492" data-section-id="asjgq0">
+
+<h2 data-start="9185" data-end="9220" data-section-id="dipksx">
+Cantidad por Género
+</h2>
+<p align="center">
+    <img src="https://raw.githubusercontent.com/Gigo-10/Practica_final/main/imagenes_PF/bokeh_plot2.png" width="700">
+</p>
+
+<h1 data-start="9475" data-end="9492" data-section-id="asjgq0">
 5. Conclusiones
 </h1>
 <p data-start="9494" data-end="9655">El desarrollo del proyecto permitió aplicar un flujo completo de análisis de datos utilizando herramientas ampliamente empleadas en ciencia de datos y analítica.</p>
